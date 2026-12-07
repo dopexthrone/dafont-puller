@@ -4,7 +4,7 @@ I built this to keep a searchable copy of DaFont's listings on my computer. It s
 
 ## Try it
 
-Requires Python 3.9 or later. From the repository root:
+Requires Python 3.9 or later. Run these commands from the repository root.
 
 ```sh
 python3 -m venv .venv
@@ -22,7 +22,7 @@ An older catalogue keeps its records and resets the page checkpoints once to bac
 
 DaFont's [download policy](https://dl.dafont.com/robots.txt) disallows automated ZIP downloads. Use the source links in the catalogue to get those archives manually. The `pull` command checks that policy before requesting an archive.
 
-On Linux, `foundry.py` can import desktop fonts from reviewed sources listed by their publishers. It needs Fontconfig and an authenticated GitHub CLI for public API reads. Replace `/path/to/font-library` with your library folder:
+On Linux, `foundry.py` can import desktop fonts from reviewed sources listed by their publishers. It needs Fontconfig and an authenticated GitHub CLI for public API reads. Replace `/path/to/font-library` with your library folder.
 
 ```sh
 python puller.py index --output /path/to/font-library/downloads/DaFont
